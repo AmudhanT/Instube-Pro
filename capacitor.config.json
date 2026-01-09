@@ -1,0 +1,14 @@
+{
+  "appId": "com.instube.downloader",
+  "appName": "Instube Downloader",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

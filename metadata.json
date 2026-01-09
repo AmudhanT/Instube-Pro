@@ -1,0 +1,8 @@
+{
+  "description": "A powerful Gemini 3 chat interface with multimodal support and streaming responses.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "Instube Downloader"
+}
